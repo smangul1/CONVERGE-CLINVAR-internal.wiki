@@ -1,0 +1,44 @@
+
+To get the ALT allele FREQ
+* AC/AN
+
+
+To get number of individuals AN/2
+
+
+We ignore cases with 3rd allele
+
+To run and get FREQ
+
+```
+python ~/code2/exac/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep.vcf chr1_EAS.csv  1 4 16 2000
+python ~/code2/exac/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep.vcf chr1_NFE.csv 1 8 18 10000
+```
+
+## NFE Non-Finland Europeans 
+Number of variants with 3rd allele, 62415
+Number of variants with <10K, 68810
+753,068 chr1_NFE.csv
+R2=0.904
+
+## EAS
+Number of variants with 3rd allele, 62415
+Number of variants with <2K, 84656
+737,222 chr1_EAS.csv
+R2=0.99460062219370582
+
+# Current results March 10, 2017
+
+EXAC (NFE) only variants present at least in 10K people
+Number of variants extracted from EXAC 753068
+Number of variants present in EXAC and CONVERGE 31411
+ 
+EXAC (EAS) only variants present at least in 2K 
+Number of variants extracted from EXAC 737222
+Number of variants present in EXAC and CONVERGE 30745
+
+Plots are in ppt here /Users/serghei/Dropbox/papers/CLINVAR/
+
+
+
+
