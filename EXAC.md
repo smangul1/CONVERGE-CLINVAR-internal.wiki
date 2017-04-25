@@ -37,6 +37,8 @@ EXAC (EAS) only variants present at least in 2K
 Number of variants extracted from EXAC 737222
 Number of variants present in EXAC and CONVERGE 30745
 
+![EAS vs CONVERGE chr1](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corrPlot/EAS_VS_CONVERGE.png)
+
 Plots are in ppt here /Users/serghei/Dropbox/papers/CLINVAR/
 
 
