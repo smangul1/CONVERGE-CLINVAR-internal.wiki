@@ -44,6 +44,13 @@ Number of variants present in EXAC and CONVERGE 30745
 
 Plots are in ppt here /Users/serghei/Dropbox/papers/CLINVAR/
 
+# Results April 25, 2017
 
+```
+/u/home/s/serghei/anaconda2/bin/python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep.vcf 1_NFE.csv 1 8 18 10000
+```
+
+Run here
+/u/home/s/serghei/scratch/CONVERGE_CLINVAR/exac
 
 
