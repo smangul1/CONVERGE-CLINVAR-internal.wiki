@@ -58,6 +58,8 @@ For NFE
 while read line; do echo "/u/home/s/serghei/anaconda2/bin/python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep.vcf ${line}_NFE.csv ${line} 8 18 10000">run_${line}.sh;done<~/code/CONVERGE-CLINVAR-internal/chr.txt ```
 
 ```
+
+```
 while read line; do echo "/u/home/s/serghei/anaconda2/bin/python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep.vcf ${line}_EAS.csv ${line} 4 16 10000">run_${line}_EAS.sh;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
 ```
 
