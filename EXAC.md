@@ -61,3 +61,9 @@ while read line; do echo "/u/home/s/serghei/anaconda2/bin/python ~/code/CONVERGE
 ```
 while read line; do echo "/u/home/s/serghei/anaconda2/bin/python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep.vcf 1_EAS.csv ${line} 4 16 10000">run_${line}_EAS.sh;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
 ```
+
+Submit jobs
+```
+ls run*sh | awk '{i+=1;print "qsub -cwd -V -N ncl"i" -l h_data=8G,time=05:00:00 "$1}' > ALL.SH
+```
+
