@@ -1,5 +1,5 @@
 ## EXAC NEP vs CONVERGE
-I considered 
+I considered variants present in 10,000 individuals
 
 ```
 1	0.904725497
@@ -31,6 +31,8 @@ Average correlation is 0.90
 
 ## EXAC EAS vs CONVERGE
 
+I considered 7,208,645 variants present in at least 2,000 individuals
+
 ```
 1	0.994600622
 2	0.997112127
@@ -58,6 +60,34 @@ X	0.964735996
 ```
 
 Average correlation 0.99
+
+The distribution of considered variants by chromosome 
+```
+1	737222
+2	518227
+3	417826
+4	274945
+5	325997
+6	364038
+7	338910
+8	249679
+9	301459
+10	283418
+11	429590
+12	381653
+13	126076
+14	243125
+15	250817
+16	328118
+17	428118
+18	109028
+19	473731
+20	180735
+21	78959
+22	162077
+X	204897
+```
+
 
 
 
