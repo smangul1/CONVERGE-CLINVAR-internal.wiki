@@ -121,5 +121,13 @@ while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.
 while read line; do echo "(https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chr${line}_exacNFE_converge.png)";done<chr.txt
 ```
 
+# Compare to prevoius variants
+
+Extract 
+
+
+```
+awk '{print $2}' converge.maf.chr1.frq.count | grep -v POS | sort | uniq>pos_CONVERGE_previous.txt
+```
 
 
