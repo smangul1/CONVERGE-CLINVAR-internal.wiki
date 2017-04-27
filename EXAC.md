@@ -77,6 +77,14 @@ Use  compare2exac.py
 ```
 while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacNFE_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
+
+for EAS
+```
+```
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_EAS.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacEAS_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
+```
+```
+
 Results are here
 ```
 /u/home/s/serghei/project/CONVERGE/CONVERGE_vs_EXAC_freq
@@ -86,16 +94,25 @@ Results are here
 
 Using corrPlot.R
 
+Get samples
+```
+ls chr*EAS* | awk -F ".txt" '{print $1}' >samples_EAS.txt
+```
+
+
 For NFE
 ```
 while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.txt ${line}.png;done<samples.txt
 ```
 
 for EAS
+```
+while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.txt ${line}.png;done<samples_EAS.txt
+```
 
-```
-while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_EAS.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacEAS_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
-```
+
+
+
 
 
 
