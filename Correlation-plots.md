@@ -24,7 +24,7 @@
 ![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chr22_exacNFE_converge.png)
 ![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chrX_exacNFE_converge.png)
 
-##EXAC EAS vs CONVERGE
+# EXAC EAS vs CONVERGE
 
 
 ![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chr1_exacEAS_converge.png)
