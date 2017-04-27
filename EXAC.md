@@ -77,5 +77,9 @@ Use  compare2exac.py
 ```
 while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacNFE_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
+Results are here
+```
+/u/home/s/serghei/project/CONVERGE/CONVERGE_vs_EXAC_freq
+```
  
 
