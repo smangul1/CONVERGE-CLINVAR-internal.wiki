@@ -68,4 +68,15 @@ grep CONFLICTED=0 clinvar_alleles.single.b37.vcf |  grep CLINICAL_SIGNIFICANCE=P
 awk -F "," '{print $3}'  ../CONVERGE_vs_EXAC_freq/chr1_exacNFE_converge.txt | grep -v pos | sort | uniq >chr1_exacNFE_converge.pos
 ```
 
+There 41 variants present in all 3
+
+For example 
+```
+1	97564154	.	C	T	.	.	MEASURESET_TYPE=Variant;MEASURESET_ID=437;RCV=RCV000000466;ALLELE_ID=15476;SYMBOL=DPYD-AS1;HGVS_C=NM_000110.3:c.2657G>A;HGVS_P=NP_000101.2:p.Arg886His;MOLECULAR_CONSEQUENCE=NM_000110.3:c.2657G>A:missense_variant;CLINICAL_SIGNIFICANCE=Pathogenic;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=OMIM;ALL_TRAITS=Dihydropyrimidine_dehydrogenase_deficiency|DIHYDROPYRIMIDINE_DEHYDROGENASE_DEFICIENCY;ALL_PMIDS=9439663;INHERITANCE_MODES=Autosomal_recessive_inheritance;AGE_OF_ONSET=All_ages;ORIGIN=germline;XREFS=Genetic_Alliance:Dihydropyrimidine+Dehydrogenase+Deficiency/2282|Genetic_Testing_Registry_(GTR):GTR000329938|Genetic_Testing_Registry_(GTR):GTR000503671|Genetic_Testing_Registry_(GTR):GTR000509033|Genetic_Testing_Registry_(GTR):GTR000509034|Genetic_Testing_Registry_(GTR):GTR000509078|Genetic_Testing_Registry_(GTR):GTR000509079|Genetic_Testing_Registry_(GTR):GTR000509080|Genetic_Testing_Registry_(GTR):GTR000509806|Genetic_Testing_Registry_(GTR):GTR000552033|MedGen:C2720286|OMIM:274270|Office_of_Rare_Diseases:19|Orphanet:1675
+```
+
+```
+1.5083866e-05,9.3984962406e-05,97564154,C,T,66296,1,21278,2
+```
+
 
