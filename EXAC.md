@@ -82,4 +82,14 @@ Results are here
 /u/home/s/serghei/project/CONVERGE/CONVERGE_vs_EXAC_freq
 ```
  
+### Generate correlation scripts
+
+Using corrPlot.R
+
+```
+while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.txt ${line}.png;done<samples.txt
+```
+
+
+
 
