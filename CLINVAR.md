@@ -139,4 +139,12 @@ There 3 variants with MAF>5%.
 ```
 Note: Needs to check aleles to match!!!
 
+Alleles are different 
+
+```
+1	201035071	.	G	C	.	.	MEASURESET_TYPE=Variant;MEASURESET_ID=143198;RCV=RCV000132734;ALLELE_ID=152916;SYMBOL=CACNA1S;HGVS_C=NM_000069.2:c.2748C>G;HGVS_P=NP_000060.2:p.His916Gln;MOLECULAR_CONSEQUENCE=NM_000069.2:c.2748C>G:missense_variant;CLINICAL_SIGNIFICANCE=Pathogenic;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=GeneReviews;ALL_TRAITS=Hypokalemic_periodic_paralysis_1|Hypokalemic_periodic_paralysis_1;ALL_PMIDS=20298421..20301512..21845430..23788249;AGE_OF_ONSET=Childhood;PREVALENCE=1-9_/_100_000;ORIGIN=germline;XREFS=GeneReviews:NBK1338|Genetic_Alliance:Hypokalemic+periodic+paralysis/3661|Genetics_Home_Reference:hypokalemic-periodic-paralysis|MedGen:C3714580|MedGen:CN031165|OMIM:170400|Orphanet:681
+
+```
+ G	C vs G A
+
 
