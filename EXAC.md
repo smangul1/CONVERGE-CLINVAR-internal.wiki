@@ -22,10 +22,10 @@ Number of variants with <10K, 68810
 R2=0.904
 
 ## EAS
--Number of variants with 3rd allele, 62415
--Number of variants with <2K, 84656
--737,222 chr1_EAS.csv
--R2=0.99460062219370582
+- Number of variants with 3rd allele, 62415
+- Number of variants with <2K, 84656
+- 737,222 chr1_EAS.csv
+- R2=0.99460062219370582
 
 # Current results March 10, 2017
 
