@@ -86,10 +86,21 @@ Results are here
 
 Using corrPlot.R
 
+For NFE
 ```
 while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.txt ${line}.png;done<samples.txt
 ```
 
+for EAS
+
+```
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_EAS.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacEAS_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
+```
+
+### Generate links to visualize in github
+```
+while read line; do echo "(https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chr${line}_exacNFE_converge.png)";done<chr.txt
+```
 
 
 
