@@ -1,5 +1,6 @@
 I have compared to EXAC
 
+```
 1	0.904725497
 2	0.89367408
 3	0.896425721
@@ -22,6 +23,7 @@ I have compared to EXAC
 20	0.889373664
 21	0.903132184
 22	0.88796376
+```
 
 
 Average correlation is 0.90
