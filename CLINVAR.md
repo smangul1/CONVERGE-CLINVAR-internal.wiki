@@ -17,6 +17,11 @@ ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh37/
 git clone https://github.com/macarthur-lab/clinvar.git
 ```
 
+to here
+```
+/u/home/s/serghei/project/CONVERGE/clinvar/new/clinvar/output/b37/single
+```
+
 This is the summary based on clinvar_alleles_stats.single.b37.txt
 
 ```
@@ -45,5 +50,14 @@ column 17: review_status
    8809 criteria provided, conflicting interpretations
    7271 reviewed by expert panel
      23 practice guideline
+```
+
+Exclude 510 which are in conflict 
+
+Consider only 40,643 Pathogenic 
+
+```
+grep CONFLICTED=0 clinvar_alleles.single.b37.vcf |  grep CLINICAL_SIGNIFICANCE=Pathogenic | wc -l
+grep CONFLICTED=0 clinvar_alleles.single.b37.vcf |  grep CLINICAL_SIGNIFICANCE=Pathogenic > clinvar_alleles.single.b37_Pathogenic.vcf
 ```
 
