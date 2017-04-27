@@ -68,3 +68,14 @@ Submit jobs
 ls run*sh | awk '{i+=1;print "qsub -cwd -V -N ncl"i" -l h_data=8G,time=05:00:00 "$1}' > ALL.SH
 ```
 
+
+### Compare EXON vs CONVERGE
+
+
+Use  compare2exac.py 
+
+```
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacNFE_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
+```
+ 
+
