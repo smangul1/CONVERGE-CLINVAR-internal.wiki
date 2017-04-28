@@ -29,32 +29,6 @@ I considered 7,185,776 (i am missing chrX now, i will update the number) variant
 
 Average correlation is 0.90
 
-The distribution of considered variants by chromosome
-
-```
-1	753068
-2	530788
-3	426393
-4	281093
-5	332526
-6	371114
-7	349364
-8	257646
-9	309675
-10	289587
-11	441691
-12	390657
-13	128756
-14	249076
-15	256958
-16	339294
-17	440646
-18	111046
-19	492333
-20	185775
-21	80815
-22	167475
-```
 
 
 ## EXAC EAS vs CONVERGE
@@ -89,32 +63,6 @@ X	0.964735996
 
 Average correlation 0.99
 
-The distribution of considered variants by chromosome 
-```
-1	737222
-2	518227
-3	417826
-4	274945
-5	325997
-6	364038
-7	338910
-8	249679
-9	301459
-10	283418
-11	429590
-12	381653
-13	126076
-14	243125
-15	250817
-16	328118
-17	428118
-18	109028
-19	473731
-20	180735
-21	78959
-22	162077
-X	204897
-```
 
 
 
