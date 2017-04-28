@@ -193,4 +193,26 @@ We obtained them by
 comm -23 t2 Pathogenic_positions_present_3studies.txt >Pathogenic_positions_present_CONVERGE_CLINVAR_notEXAC.pos
 ```
 
+get FREQ by
 
+```
+while read line; do awk '{if($2=='$line') print}' ../freq_CONVERGE/converge.maf.chr1.frq.count;done<Pathogenic_positions_present_CONVERGE_CLINVAR_notEXAC.pos 
+```
+
+```
+1	152285219	2	21280	G:21279	A:1
+1	156100479	2	21280	C:21279	G:1
+1	171621616	2	21280	G:21195	A:85
+1	179544941	2	21280	G:21279	A:1
+1	24124208	2	21280	G:21278	A:2
+1	27240332	2	21280	G:21278	A:2
+1	29344900	2	21280	C:21280	T:0
+1	35226920	2	21280	G:21278	A:2
+1	40737681	2	21280	C:21279	T:1
+1	45973163	2	21280	C:21279	T:1
+1	55464869	2	21280	G:21279	A:1
+1	55464881	2	21280	C:21280	T:0
+1	6528438	2	21280	C:21279	G:1
+1	70881670	2	21280	C:21279	T:1
+1	85733374	2	21280	C:17881	T:3399
+```
