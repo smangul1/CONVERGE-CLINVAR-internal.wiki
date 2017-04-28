@@ -1,9 +1,19 @@
 Cases:
-1) rare (<5%) in CONVERGE and rare (<5%) in NFE and present in CLINVAR as pathogenic  => pathogenic in  both populations
-2) rare (<5%) in CONVERGE and common in NFE and present in CLINVAR as pathogenic => not pathogenic in the Chinese population
-3) common in CONVERGE and common in NFE and present in CLINVAR as pathogenic => FP CLINVAR
+1) common in CONVERGE and rare (<5%) in NFE and present in CLINVAR as pathogenic  
+2) rare (<5%) in CONVERGE and common in NFE and present in CLINVAR as pathogenic 
+3) common in CONVERGE and common in NFE and present in CLINVAR as pathogenic 
 
 # Results
+
+I select those cases: common in CONVERGE and rare (<5%) in NFE and present in CLINVAR as pathogenic  
+
+1) 
+```
+CONVERGE : 12	112241766	2	21280	G:20197	A:1083	0.0536218
+EXAC : 12 112241766 rs671 G A	6.19988e-05 
+CLINVAR : 12	112241766	.	G	A	.	.	MEASURESET_TYPE=Variant;MEASURESET_ID=18390;RCV=RCV000020058|RCV000020059|RCV000020060|RCV000020061|RCV000020062;ALLELE_ID=33429;SYMBOL=ALDH2;HGVS_C=NM_000690.3:c.1510G>A;HGVS_P=NP_000681.2:p.Glu504Lys;MOLECULAR_CONSEQUENCE=NM_000690.3:c.1510G>A:missense_variant;CLINICAL_SIGNIFICANCE=Pathogenic|protective|risk_factor;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=OMIM;ALL_TRAITS=Acute_alcohol_sensitivity|ALCOHOL_SENSITIVITY..ACUTE|Alcohol_dependence|Susceptibility_to_hangover|Sublingual_nitroglycerin..susceptibility_to_poor_response_to|Esophageal_cancer..alcohol-related..susceptibility_to;ALL_PMIDS=10627091..10780266..15654505..16046871..16440063..17885622..18056758..20010786..2987944..4065146..6582480..7180842..7593603..8903321;ORIGIN=germline;XREFS=Genetic_Alliance:Acute+alcohol+sensitivity/7630|MedGen:C2674838|OMIM:610251|Genetic_Alliance:Alcohol+dependence/7663|MedGen:C0001973|OMIM:100650.0001|OMIM:103720.0001|OMIM:103720.0002|OMIM:103730.0001|OMIM:103730.0002|OMIM:103780|MedGen:C2608086|MedGen:C2676227|MedGen:C3149226
+```
+
 
 ```
 -----------------------------
