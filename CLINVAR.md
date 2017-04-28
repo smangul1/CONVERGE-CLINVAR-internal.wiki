@@ -62,7 +62,9 @@ grep CONFLICTED=0 clinvar_alleles.single.b37.vcf |  grep CLINICAL_SIGNIFICANCE=P
 ```
 
 
-# Compare positions from CLINVAR and CONVERGE and EXAC
+# Compare positions from CLINVAR and CONVERGE and EXAC for chr1
+
+We consider 31410 variants which have the same alleles in both CONVERGE and EXAC-NFE
 
 ```
 awk -F "," '{print $3}'  ../CONVERGE_vs_EXAC_freq/chr1_exacNFE_converge.txt | grep -v pos | sort | uniq >chr1_exacNFE_converge.pos
