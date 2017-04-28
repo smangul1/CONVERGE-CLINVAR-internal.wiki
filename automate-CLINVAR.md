@@ -14,6 +14,7 @@ paste commom.CONVERGE.freq commom.CONVERGE.freq2 | awk '{if ($7>0.05) print}'
 Split exac
 ```
 while read line; do awk  '{if ($2=='${line}') print}' ~/project/CONVERGE/freq_CONVERGE/converge.maf.chr2.frq.count ;done<commom.pos >commom.CONVERGE.freq```
+```
 
 Example chr2
 
