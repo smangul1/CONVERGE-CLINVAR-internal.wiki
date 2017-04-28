@@ -13,7 +13,7 @@ CONVERGE=0.47
 ```
 -1000G 
 
-![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/QC_outliers/1000G_rs3820293.png)
+![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/QC_outliers/100G_rs3820293.png)
 
 
 
