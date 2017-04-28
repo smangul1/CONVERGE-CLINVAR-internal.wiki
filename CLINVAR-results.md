@@ -2,7 +2,7 @@ Cases:
 1) common in CONVERGE and rare (<5%) in NFE and present in CLINVAR as pathogenic  
 2) rare (<5%) in CONVERGE and common in NFE and present in CLINVAR as pathogenic 
 3) common in CONVERGE and common in NFE and present in CLINVAR as pathogenic 
-4) present in CONVERGE and not present in NFE
+4) present in CONVERGE and not present in NFE and present in CLINVAR as pathogenic  
 
 
 # Results
