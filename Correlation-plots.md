@@ -29,7 +29,8 @@ The freq is from major allele from EXAC
 
 # EXAC EAS vs CONVERGE
 
-The freq is MAF from EXAC
+The freq is from major allele from EXAC
+
 
 For example
 ```
