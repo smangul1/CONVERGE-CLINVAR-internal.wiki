@@ -62,7 +62,7 @@ grep CONFLICTED=0 clinvar_alleles.single.b37.vcf |  grep CLINICAL_SIGNIFICANCE=P
 ```
 
 
-### Compare positions from CLINVAR and CONVERGE and EXAC
+# Compare positions from CLINVAR and CONVERGE and EXAC
 
 ```
 awk -F "," '{print $3}'  ../CONVERGE_vs_EXAC_freq/chr1_exacNFE_converge.txt | grep -v pos | sort | uniq >chr1_exacNFE_converge.pos
@@ -78,6 +78,12 @@ For example case3 - rare in Exac and rare in CONVERGE
 ```
 1.5083866e-05,9.3984962406e-05,97564154,C,T,66296,1,21278,2
 ```
+
+Common position between CLINVAR and EXAC-CONVERGE obtain by 
+```
+comm -12 clinvar_alleles.single.b37_Pathogenic_chr1.pos chr1_exacNFE_converge.pos
+```
+For chr1 - 41 positions
 
 
 To extract lines from EXAC/CONVERGE freq file from that 41 positions
@@ -145,6 +151,6 @@ Alleles are different
 1	201035071	.	G	C	.	.	MEASURESET_TYPE=Variant;MEASURESET_ID=143198;RCV=RCV000132734;ALLELE_ID=152916;SYMBOL=CACNA1S;HGVS_C=NM_000069.2:c.2748C>G;HGVS_P=NP_000060.2:p.His916Gln;MOLECULAR_CONSEQUENCE=NM_000069.2:c.2748C>G:missense_variant;CLINICAL_SIGNIFICANCE=Pathogenic;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=GeneReviews;ALL_TRAITS=Hypokalemic_periodic_paralysis_1|Hypokalemic_periodic_paralysis_1;ALL_PMIDS=20298421..20301512..21845430..23788249;AGE_OF_ONSET=Childhood;PREVALENCE=1-9_/_100_000;ORIGIN=germline;XREFS=GeneReviews:NBK1338|Genetic_Alliance:Hypokalemic+periodic+paralysis/3661|Genetics_Home_Reference:hypokalemic-periodic-paralysis|MedGen:C3714580|MedGen:CN031165|OMIM:170400|Orphanet:681
 
 ```
- G	C vs G A
+ G/C (CLINVAR) vs G A (EXAC and CONVERGE)
 
 
