@@ -245,8 +245,9 @@ EAS=1313/8642=15.2%
 
 ```
 mkdir chr2
-awk '{print $2}' /u/home/s/serghei/project/CONVERGE/freq_CONVERGE/converge.maf.chr1.frq.count | grep -v POS | sort | uniq >chr2_CONVERGE.pos
-comm -12 
+awk '{if ($1==2) print $2}' /u/home/s/serghei/scratch/CONVERGE_CLINVAR/clinvar_alleles.single.b37_Pathogenic.vcf | sort >chr2_CLINVAR.pos
+comm -12 chr2_CONVERGE.pos chr2_CLINVAR.pos
+
 ```
 
 
