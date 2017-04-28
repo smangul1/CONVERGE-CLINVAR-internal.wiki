@@ -10,8 +10,7 @@
 ```
 
 QC
-[QC](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/QC_outliers/QC_rs3820293.png)
-
+![QC](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/QC_outliers/QC_rs3820293.png)
 
 
 ```
