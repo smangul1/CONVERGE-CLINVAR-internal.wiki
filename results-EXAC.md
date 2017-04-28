@@ -1,6 +1,8 @@
 ## EXAC NEP vs CONVERGE
 I considered 7,185,776 (i am missing chrX now, i will update the number) variants present in at least 10,000 individuals
 
+The freq is MAF from EXAC
+
 ```
 1	0.904725497
 2	0.89367408
