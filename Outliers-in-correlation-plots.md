@@ -1,4 +1,4 @@
-# chr1
+### Examle 1 rs3820293
 
 ```
 0.0,0.473073308271,21806621,T,G,5958,0,11213,10067
@@ -11,9 +11,12 @@
 QC
 ![QC](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/QC_outliers/QC_rs3820293.png)
 
-### 1000G 
+-1000G 
 
 ![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/QC_outliers/1000G_rs3820293.png)
+
+
+### Examle 2
 
 
 #Raw data 
