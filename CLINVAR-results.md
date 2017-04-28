@@ -5,6 +5,11 @@ Cases:
 4) present in CONVERGE and not present in NFE and present in CLINVAR as pathogenic  
 
 
+## I missed those
+```
+6	46677098	2	21280	C:19930	A:1350	0.0677371
+```
+
 # Results
 
 ### Cases from (4) present in CONVERGE and not present in NFE
