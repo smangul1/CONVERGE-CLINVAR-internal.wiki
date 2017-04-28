@@ -29,6 +29,9 @@ The freq is MAF from EXAC
 
 # EXAC EAS vs CONVERGE
 
+The freq is MAF from EXAC
+
+
 
 ![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chr1_exacEAS_converge.png)
 ![](https://github.com/smangul1/CONVERGE-CLINVAR-internal/blob/master/corr_exacNFE_CONVERGE/chr2_exacEAS_converge.png)
