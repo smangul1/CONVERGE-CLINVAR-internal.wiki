@@ -250,4 +250,9 @@ comm -12 chr2_CONVERGE.pos chr2_CLINVAR.pos
 
 ```
 
+Split exac
+```
+while read line; do awk '{if($1=='${line}') print}' ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep.vcf  >ExAC.r0.3.1.sites.vep_chr${line}.vcf;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
+```
+
 
