@@ -160,4 +160,37 @@ clinvar_alleles.single.b37_Pathogenic.vcf:1	201035071	.	G	C	MEASURESET_TYPE=Vari
 
 Pathogenic_positions_present_3studies.freq:0.014940274559,0.207142857143,201035071,G,A,56090,838,16872,4408
 ```
+# Compare CONVERGE and CLINVAR
+
+We don't consider EXAC here
+
+Extrcact position from converge
+```
+awk '{print $2}' converge.maf.chr1.frq.count | sort | uniq >../clinvar_vs_converge/chr1_ONLY_converge.pos
+```
+
+Variants which are in CLINVAR and CONVERGE. But not in EXAC
+```
+152285219
+156100479
+171621616
+179544941
+24124208
+27240332
+29344900
+35226920
+40737681
+45973163
+55464869
+55464881
+6528438
+70881670
+85733374
+```
+
+We obtained them by
+```
+comm -23 t2 Pathogenic_positions_present_3studies.txt >Pathogenic_positions_present_CONVERGE_CLINVAR_notEXAC.pos
+```
+
 
