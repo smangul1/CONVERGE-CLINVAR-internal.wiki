@@ -14,6 +14,14 @@ To run and get FREQ
 python ~/code2/exac/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep.vcf chr1_EAS.csv  1 4 16 2000
 python ~/code2/exac/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep.vcf chr1_NFE.csv 1 8 18 10000
 ```
+- update may 3 2017
+X was wrong. rerunning it
+```
+python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep_chrX.vcf chrX_EAS.csv  1 4 16 2000
+python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep_chrX.vcf chrX_NFe.csv 1 8 18 10000
+```
+
+
 
 ## NFE Non-Finland Europeans 
 Number of variants with 3rd allele, 62415
