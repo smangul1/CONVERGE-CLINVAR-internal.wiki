@@ -7,3 +7,10 @@ Exac:121392,105
 from browser : 105	8650	1	0	0.01214
 
 ```
+
+# Other chrs are not impacted! 
+
+```
+My : 0.999403625954,0.999906015038,69511,A,G,8384,8379,2,21278
+from browser : East Asian	8379	8384	4187	0.9994
+```
