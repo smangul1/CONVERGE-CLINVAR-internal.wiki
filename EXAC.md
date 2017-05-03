@@ -18,8 +18,13 @@ python ~/code2/exac/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep.vcf chr1_NFE.
 X was wrong. rerunning it
 ```
 awk '{if ($1=="X") print}' ExAC.r0.3.1.sites.vep.vcf >ExAC.r0.3.1.sites.vep_chrX.vcf
-python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep_chrX.vcf X_EAS.csv  1 4 16 2000
-python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep_chrX.vcf X_NFe.csv 1 8 18 10000
+python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep_chrX.vcf X_EAS.csv  X 4 16 2000
+python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py ../exac_2015/ExAC.r0.3.1.sites.vep_chrX.vcf X_NFe.csv X 8 18 10000
+```
+
+I need to rewrite the script to extract AC_NFE and AC_EAS since the column number corresponding to AC_NFE and AC_EAS is differnt at least of X chr
+```
+AC_Adj0_Filter  AC=1;AC_AFR=0;AC_AMR=0;AC_Adj=0;AC_EAS=0;AC_FIN=0;AC_Het=0;AC_Hom=0;AC_NFE=0;AC_OTH=0;AC_SAS=0;AF=0.020;AN=50;AN_AFR=0;AN_AMR=0;AN_Adj=0;AN_EAS=0;AN_FIN=0;AN_NFE=0;AN_OTH=0;AN_SAS=0;BaseQRankSum=0.727;ClippingRankSum=0.727;DP=61;FS=0.000;GQ_MEAN=6.36;GQ_STDDEV=3.27;Het_AFR=0;Het_AMR=0;Het_EAS=0;Het_FIN=0;Het_NFE=0;Het_OTH=0;Het_SAS=0;Hom_AFR=0;Hom_AMR=0;Hom_EAS=0;Hom_FIN=0;Hom_NFE=0;Hom_OTH=0;Hom_SAS=0;InbreedingCoeff=-0.1325;MQ=29.00;MQ0=0;MQRankSum=0.727;NCC=91768;QD=14.59;ReadPosRankSum=0.727;VQSLOD=-4.802e-01;culprit=MQ;DP_HIST=24|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0,1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0;GQ_HIST=1|23|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0,0|0|0|0|1|0|0|0|0|0|0|0|0|0|0|0|0|0|0|0;DOUBLETON_DIST=.;AC_MALE=.;AC_FEMALE=.;AN_MALE=0;AN_FEMALE=0;AC_CONSANGUINEOUS=.;AN_CONSANGUINEOUS=0;Hom_CONSANGUINEOUS=.;CSQ=A|missense_variant|MODERATE|OR4F21|ENSG00
 ```
 
 
