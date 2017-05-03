@@ -93,6 +93,12 @@ while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../f
 ```
 ```
 
+update may 3. rerun x
+```
+python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/X_NFE.csv ../freq_CONVERGE/converge.maf.chrX.frq.count chrX_exacNFE_converge.txt
+```
+
+
 Results are here
 ```
 /u/home/s/serghei/project/CONVERGE/CONVERGE_vs_EXAC_freq
