@@ -255,4 +255,10 @@ Split exac
 while read line; do awk '{if($1=='${line}') print}' ~/project/CONVERGE/exac_2015/ExAC.r0.3.1.sites.vep.vcf  >ExAC.r0.3.1.sites.vep_chr${line}.vcf;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
 
+# New May 6 2017
+
+```
+Do you know how many clinvar variants are NOT found in ExAC? As another angle to set our paper apart from ExAC, I'm wondering if there are a set of variants in clinvar that are in non-exonic regions such that ExAC can't say anything about their pathogenicity but CONVERGE can? You showed 1 variant that was in CONVERGE, common, but not in ExAC. Is that the only variant in clinvar that is not in ExAC?
+```
+
 
