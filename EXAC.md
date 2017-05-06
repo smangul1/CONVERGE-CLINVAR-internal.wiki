@@ -183,5 +183,8 @@ while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../f
 
 ```
 grep "(" log_EAS.txt | sed 's/(//' | awk -F "," '{print $1}' >corr_EAS1.txt
-paste ~/code/CONVERGE-CLINVAR-internal/chr.txt corr_EAS1.txt 
+paste ~/code/CONVERGE-CLINVAR-internal/chr.txt corr_EAS1.txt
+
+grep "(" log_NFE.txt | sed 's/(//' | awk -F "," '{print $1}' >corr_NFE1.txt 
+paste ~/code/CONVERGE-CLINVAR-internal/chr.txt corr_NFE1.txt 
 ```
