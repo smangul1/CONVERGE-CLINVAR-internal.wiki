@@ -188,3 +188,10 @@ paste ~/code/CONVERGE-CLINVAR-internal/chr.txt corr_EAS1.txt
 grep "(" log_NFE.txt | sed 's/(//' | awk -F "," '{print $1}' >corr_NFE1.txt 
 paste ~/code/CONVERGE-CLINVAR-internal/chr.txt corr_NFE1.txt 
 ```
+
+
+make corr plots for NFE
+
+```
+while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.txt ${line}.png;done<samples_NFE.txt 
+```
