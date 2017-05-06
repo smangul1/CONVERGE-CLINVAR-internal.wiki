@@ -100,10 +100,14 @@ while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../f
 ```
 
 for EAS
-```
+
 ```
 while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_EAS.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacEAS_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
+
+```
+grep "(" log.txt  | sed 's/(//' | awk -F "," '{print $1}' >t1.txt
+grep "Number of variants from ExAC" log.txt | awk '{print $6}' >t2.txt
 ```
 
 update may 3. rerun x
