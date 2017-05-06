@@ -180,3 +180,8 @@ while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../f
 while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacNFE_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt  >log_NFE.txt
 /u/home/s/serghei/project/CONVERGE/CONVERGE_vs_EXAC_freq
 ```
+
+```
+grep "(" log_EAS.txt | sed 's/(//' | awk -F "," '{print $1}' >corr_EAS1.txt
+paste ~/code/CONVERGE-CLINVAR-internal/chr.txt corr_EAS1.txt 
+```
