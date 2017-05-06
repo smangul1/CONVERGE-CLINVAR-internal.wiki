@@ -25,3 +25,21 @@ Extract ExAc
 ```
 while read line ; do awk -F "," '{print $2}' ${line}_NFE.csv | sort | uniq >${line}_NFE.pos;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
 ```
+
+## Where the data 
+
+- CLINVAR
+
+```
+/u/home/s/serghei/project/CONVERGE/clinvar_vs_converge2
+clinvarByChr  posCLINVAR
+```
+- ExAC
+```
+/u/home/s/serghei/project/CONVERGE/freq_EXAC
+```
+- CONVERGE
+
+```
+/u/home/s/serghei/project/CONVERGE/freq_CONVERGE
+```
