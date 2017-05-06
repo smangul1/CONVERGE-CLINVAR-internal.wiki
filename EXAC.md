@@ -159,11 +159,11 @@ awk '{print $2}' converge.maf.chr1.frq.count | grep -v POS | sort | uniq>pos_CON
 
 # New. Re-calculate the freq for EXAC. USE AC_ and AN_ as delimiters 
 
+EAS
 ```
-while read line; do python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py /u/home/s/serghei/scratch/CONVERGE_CLINVAR/ExAC.r0.3.1.sites.vep_chr${line}.vcf ${line}_EAS.csv X EAS 2000;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
-```
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py /u/home/s/serghei/scratch/CONVERGE_CLINVAR/ExAC.r0.3.1.sites.vep_chr${line}.vcf ${line}_EAS.csv ${line} EAS 2000;done<~/code/CONVERGE-CLINVAR-internal/chr.txt ```
 
 NFE
 ```
-while read line; do python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py /u/home/s/serghei/scratch/CONVERGE_CLINVAR/ExAC.r0.3.1.sites.vep_chr${line}.vcf ${line}_NFE.csv X NFE 10000;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py /u/home/s/serghei/scratch/CONVERGE_CLINVAR/ExAC.r0.3.1.sites.vep_chr${line}.vcf ${line}_NFE.csv ${line} NFE 10000;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
 ```
