@@ -35,7 +35,7 @@ Average correlation is 0.90
 
 ## EXAC EAS vs CONVERGE
 
-I considered 7,208,645 variants present in at least 2,000 individuals
+I considered 300,642 variants present in at least 2,000 individuals in ExAc and present in CONVERGE with identical alleles
 
 Updated May 6. Bug in x was fixed
 
