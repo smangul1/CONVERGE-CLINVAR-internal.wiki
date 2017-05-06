@@ -173,3 +173,10 @@ NFE
 ```
 while read line; do python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py /u/home/s/serghei/scratch/CONVERGE_CLINVAR/ExAC.r0.3.1.sites.vep_chr${line}.vcf ${line}_NFE.csv ${line} NFE 10000;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
 ```
+Rerruning coparison of EXAC vs CONVERGE freq
+
+```
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_EAS.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacEAS_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt>log_EAS.txt
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare2exac.py ../freq_EXAC/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count chr${line}_exacNFE_converge.txt;done<~/code/CONVERGE-CLINVAR-internal/chr.txt  >log_NFE.txt
+/u/home/s/serghei/project/CONVERGE/CONVERGE_vs_EXAC_freq
+```
