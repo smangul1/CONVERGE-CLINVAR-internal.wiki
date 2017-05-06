@@ -41,3 +41,15 @@ or minor allele
 Thanks,
 Serghei
 ```
+
+## Update May 6, 2017
+
+The problem was solved. vcf2freq.py was updated! 
+
+Example chrX
+```
+X,200879,rs193011766,A,G,105,8650,0.987861271676
+from browser : 105	8650	1	0	0.01214
+Sucess! 
+```
+
