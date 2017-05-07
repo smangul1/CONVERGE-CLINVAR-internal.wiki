@@ -290,4 +290,5 @@ while read line ; do comm -13 posCLINVAR/clinvar_2017013-chr${line}.pos ../freq_
    4083 8.pos
    5624 9.pos
    7571 X.pos
+ 141214 total
 ```
