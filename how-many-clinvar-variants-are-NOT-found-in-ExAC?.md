@@ -40,7 +40,7 @@ while read line ; do comm -13 posCLINVAR/clinvar_2017013-chr${line}.pos ../freq_
 while read line ; do comm -12 ${line}.pos ../../freq_CONVERGE/converge.maf.chr${line}.frq.pos | sort >1_CONVERGE.pos;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
 
-Amont htose present in CLINvAR and not present in EXAC, this number present in CONVEGRE
+Among those CLINvAR variants not present in EXAC, see below the number present in CONveRGE
 
 ```
    707 10_CONVERGE.pos
