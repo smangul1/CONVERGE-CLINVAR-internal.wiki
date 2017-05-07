@@ -4,3 +4,10 @@
 - consider NFE EXAC
 - no constraints on the number of individuals
 
+
+Here we have all Exac variants supported by at least 1 individual
+
+```
+/u/home/s/serghei/project/CONVERGE/freq_EXAC_supportedByAnyIndividuals
+
+```
