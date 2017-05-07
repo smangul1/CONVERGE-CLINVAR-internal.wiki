@@ -297,3 +297,31 @@ while read line ; do comm -13 posCLINVAR/clinvar_2017013-chr${line}.pos ../freq_
 while read line ; do comm -12 ${line}.pos ../../freq_CONVERGE/converge.maf.chr${line}.frq.pos | sort >1_CONVERGE.pos;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
 
+Amont htose present in CLINvAR and not present in EXAC, this number present in CONVEGRE
+
+```
+   707 10_CONVERGE.pos
+   924 11_CONVERGE.pos
+   751 12_CONVERGE.pos
+   545 13_CONVERGE.pos
+   450 14_CONVERGE.pos
+   557 15_CONVERGE.pos
+   826 16_CONVERGE.pos
+  1032 17_CONVERGE.pos
+   350 18_CONVERGE.pos
+   689 19_CONVERGE.pos
+  1181 1_CONVERGE.pos
+   359 20_CONVERGE.pos
+   231 21_CONVERGE.pos
+   336 22_CONVERGE.pos
+  1274 2_CONVERGE.pos
+   824 3_CONVERGE.pos
+   637 4_CONVERGE.pos
+   981 5_CONVERGE.pos
+   811 6_CONVERGE.pos
+   574 7_CONVERGE.pos
+   545 8_CONVERGE.pos
+   724 9_CONVERGE.pos
+   283 X_CONVERGE.pos
+ 15591 total
+```
