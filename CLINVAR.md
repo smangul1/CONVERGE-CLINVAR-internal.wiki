@@ -257,8 +257,13 @@ while read line; do awk '{if($1=='${line}') print}' ~/project/CONVERGE/exac_2015
 
 # New May 6 2017
 
+
+- Do you know how many clinvar variants are NOT found in ExAC? As another angle to set our paper apart from ExAC, I'm wondering if there are a set of variants in clinvar that are in non-exonic regions such that ExAC can't say anything about their pathogenicity but CONVERGE can? You showed 1 variant that was in CONVERGE, common, but not in ExAC. Is that the only variant in clinvar that is not in ExAC?
+
+to get pos which are on Clinvar but not in COnvergE
+
 ```
-Do you know how many clinvar variants are NOT found in ExAC? As another angle to set our paper apart from ExAC, I'm wondering if there are a set of variants in clinvar that are in non-exonic regions such that ExAC can't say anything about their pathogenicity but CONVERGE can? You showed 1 variant that was in CONVERGE, common, but not in ExAC. Is that the only variant in clinvar that is not in ExAC?
+while read line ; do comm -13 posCLINVAR/clinvar_2017013-chr${line}.pos ../freq_EXAC/${line}_NFE.pos >clinvar_notEXaC/${line}.pos;done<~/code/ROP-internal/chr.txt
 ```
 
 
