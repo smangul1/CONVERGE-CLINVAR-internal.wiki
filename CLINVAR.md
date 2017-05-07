@@ -292,3 +292,8 @@ while read line ; do comm -13 posCLINVAR/clinvar_2017013-chr${line}.pos ../freq_
    7571 X.pos
  141214 total
 ```
+
+```
+while read line ; do comm -12 ${line}.pos ../../freq_CONVERGE/converge.maf.chr${line}.frq.pos | sort >1_CONVERGE.pos;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
+```
+
