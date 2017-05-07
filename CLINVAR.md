@@ -266,4 +266,28 @@ to get pos which are on Clinvar but not in COnvergE
 while read line ; do comm -13 posCLINVAR/clinvar_2017013-chr${line}.pos ../freq_EXAC/${line}_NFE.pos >clinvar_notEXaC/${line}.pos;done<~/code/ROP-internal/chr.txt
 ```
 
-
+```
+  285926 10.pos
+  436175 11.pos
+  386255 12.pos
+  126204 13.pos
+  246268 14.pos
+  254293 15.pos
+  334744 16.pos
+  435003 17.pos
+  109617 18.pos
+  488357 19.pos
+  745565 1.pos
+  184209 20.pos
+   79498 21.pos
+  165910 22.pos
+  519738 2.pos
+  421941 3.pos
+  278332 4.pos
+  327986 5.pos
+  367164 6.pos
+  345426 7.pos
+  254535 8.pos
+  305466 9.pos
+  182395 X.pos
+```
