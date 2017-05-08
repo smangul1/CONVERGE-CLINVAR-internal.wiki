@@ -13,6 +13,16 @@ Obtained by running
 while read line ; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_converge_exac.py ../freq_EXAC_supportedByAnyIndividuals/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count ${line} ${line}_CLINVAR.csv;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
 ```
 
+
+~
+~
+~
+~
+~
+~
+~
+~
+
 - Results
 
 header
