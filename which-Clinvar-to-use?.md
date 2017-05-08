@@ -47,3 +47,7 @@ grep 201035071 clinvar_20170501.vcf | awk -F "CLNSIG" '{print $2}'
 
 # May 8. I decided to use exac-clinvar
 
+```
+/u/home/s/serghei/project/CONVERGE/clinvar/new/clinvar/output/b37/single/clinvar_alleles.single.b37.vcf
+```
+
