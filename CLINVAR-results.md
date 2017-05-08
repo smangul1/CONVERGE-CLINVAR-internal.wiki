@@ -5,6 +5,18 @@ Cases:
 4) present in CONVERGE and not present in NFE and present in CLINVAR as pathogenic  
 
 
+# New results (May 8, 2017)
+
+Obtained by running 
+
+```
+while read line ; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_converge_exac.py ../freq_EXAC_supportedByAnyIndividuals/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count ${line} ${line}_CLINVAR.csv;done<~/code/CONVERGE-CLINVAR-internal/chr.txt
+```
+
+
+
+# Old results obtained semi-manually 
+
 ## I missed those
 ```
 6	46677098	2	21280	C:19930	A:1350	0.0677371
