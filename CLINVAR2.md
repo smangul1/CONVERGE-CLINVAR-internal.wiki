@@ -21,3 +21,7 @@ python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_converge_exac.py ../freq
 ```
 
 working!!!!
+
+problem with clinvar file
+check consistency of clinvar exac and clinvar !
+
