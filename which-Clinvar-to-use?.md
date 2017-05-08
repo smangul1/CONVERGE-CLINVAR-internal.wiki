@@ -17,3 +17,9 @@ Ignore this for now
 - some information here
 https://davetang.org/muse/2017/01/27/genomic-location-pathogenic-clinvar-variants/
 
+
+- CLNSIG
+```
+##INFO=<ID=CLNSIG,Number=.,Type=String,Description="Variant Clinical Significance, 0 - Uncertain significance, 1 - not provided, 2 - Benign, 3 - Likely benign, 4 - Likely pathogenic, 5 - Pathogenic, 6 - drug response, 7 - histocompatibility, 255 - other">
+```
+
