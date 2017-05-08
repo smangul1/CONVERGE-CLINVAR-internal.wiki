@@ -48,7 +48,6 @@ while read line ; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_con
      46 7_CLINVAR.csv.BENIGN
      27 8_CLINVAR.csv.BENIGN
      42 9_CLINVAR.csv.BENIGN
-     52 test.BENIGN
      28 X_CLINVAR.csv.BENIGN
 ```
 
