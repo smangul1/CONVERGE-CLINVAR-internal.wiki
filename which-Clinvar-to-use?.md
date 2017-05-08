@@ -25,3 +25,10 @@ https://davetang.org/muse/2017/01/27/genomic-location-pathogenic-clinvar-variant
 
 - New version : clinvar_20170501.vcf
 - Old version : clinvar_20170130.vcf
+
+# How to get status
+
+```
+grep 201035071 clinvar_20170501.vcf | awk -F "CLNSIG" '{print $2}'
+=2|2,5;CLNDSDB=MedGen|MedGen:Orphanet,MedGen:OMIM;CLNDSDBID=CN169374|C0238358:ORPHA681,C3714580:170400;CLNDBN=not_specified|Hypokalemic_periodic_paralysis,Hypokalemic_periodic_paralysis_1;CLNREVSTAT=mult|single,no_criteria;CLNACC=RCV000248838.2|RCV000298607.1,RCV000132734.2;CAF=0.9461,0.05391,.;COMMON=1
+```
