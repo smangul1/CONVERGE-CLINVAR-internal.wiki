@@ -24,6 +24,34 @@ while read line ; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_con
 ```
 
 
+- number per chr : BENIGN which are  rare in EXAC and common in CONVEGRE
+```
+     63 10_CLINVAR.csv.BENIGN
+     30 11_CLINVAR.csv.BENIGN
+     37 12_CLINVAR.csv.BENIGN
+     24 13_CLINVAR.csv.BENIGN
+     22 14_CLINVAR.csv.BENIGN
+     40 15_CLINVAR.csv.BENIGN
+     43 16_CLINVAR.csv.BENIGN
+     50 17_CLINVAR.csv.BENIGN
+     10 18_CLINVAR.csv.BENIGN
+     46 19_CLINVAR.csv.BENIGN
+     85 1_CLINVAR.csv.BENIGN
+     17 20_CLINVAR.csv.BENIGN
+     16 21_CLINVAR.csv.BENIGN
+     20 22_CLINVAR.csv.BENIGN
+    125 2_CLINVAR.csv.BENIGN
+     49 3_CLINVAR.csv.BENIGN
+     37 4_CLINVAR.csv.BENIGN
+     45 5_CLINVAR.csv.BENIGN
+     52 6_CLINVAR.csv.BENIGN
+     46 7_CLINVAR.csv.BENIGN
+     27 8_CLINVAR.csv.BENIGN
+     42 9_CLINVAR.csv.BENIGN
+     52 test.BENIGN
+     28 X_CLINVAR.csv.BENIGN
+```
+
 # Old results obtained semi-manually 
 
 ## I missed those
