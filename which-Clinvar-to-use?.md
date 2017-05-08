@@ -26,7 +26,7 @@ https://davetang.org/muse/2017/01/27/genomic-location-pathogenic-clinvar-variant
 - Old version : clinvar_20170130.vcf
 
 
-```
+
 # Looks like EXAC-CLINVAR is OK! Updated :  May 8 2017
 
 For example  201035071
