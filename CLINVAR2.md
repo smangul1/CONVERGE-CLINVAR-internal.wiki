@@ -20,4 +20,4 @@ make this work
 python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_converge_exac.py ../freq_EXAC_supportedByAnyIndividuals/1_NFE.csv ../freq_CONVERGE/converge.maf.chr1.frq.count clinvarByChr/clinvar_2017013-chr1.vcf  test
 ```
 
-so far nothing in the intersection
+working!!!!
