@@ -195,3 +195,12 @@ make corr plots for NFE
 ```
 while read line; do Rscript ~/code/CONVERGE-CLINVAR-internal/corrPlot.R ${line}.txt ${line}.png;done<samples_NFE.txt 
 ```
+
+
+# May 8
+
+Get freq for all EXAC with no filtering 
+
+```
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/vcf2freq.py /u/home/s/serghei/scratch/CONVERGE_CLINVAR/ExAC.r0.3.1.sites.vep_chr${line}.vcf ${line}_NFE.csv ${line} NFE 1;done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
+```
