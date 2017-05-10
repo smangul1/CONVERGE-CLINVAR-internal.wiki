@@ -54,7 +54,7 @@ Sucess!
 ```
 
 
-```
+
 Hi Serghei,
 
 Thanks for these. However, I have a few questions for both parts of your results:
@@ -83,5 +83,5 @@ http://exac.broadinstitute.org/variant/X-105278361-C-A
 
 Thanks,
 Charleston
-```
+
 
