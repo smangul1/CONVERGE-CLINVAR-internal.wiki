@@ -44,11 +44,8 @@ Am i missing those?
 8:133900495
 ```
 
+- No. all of them have different alleles in the CLINVAR compared to EXAC/CONVEGRE
 
-```
-1:201035071 - it is BENIGN
-chr1.BENIGN:1,0.014940274559,0.207142857143,201035071,G,A,56090,838,16872,4408,G,A,MEASURESET_TYPE=Variant;MEASURESET_ID=254822;RCV=RCV000248838|RCV000298607;ALLELE_ID=249618;SYMBOL=CACNA1S;HGVS_C=NM_000069.2:c.2748C>T;HGVS_P=NP_000060.2:p.His916_eq_;MOLECULAR_CONSEQUENCE=NM_000069.2:c.2748C>T:synonymous_variant;CLINICAL_SIGNIFICANCE=Benign;PATHOGENIC=0;BENIGN=1;CONFLICTED=0;REVIEW_STATUS=criteria_provided..multiple_submitters..no_conflicts;GOLD_STARS=2;ALL_SUBMITTERS=PreventionGenetics..PreventionGenetics|Illumina_Clinical_Services_Laboratory..Illumina;ALL_TRAITS=not_specified|NOT_SPECIFIED|Hypokalemic_periodic_paralysis|Hypokalemic_Periodic_Paralysis;ALL_PMIDS=23788249..25741868|20301512..21845430..23788249;ORIGIN=germline;XREFS=MedGen:CN169374|GeneReviews:NBK1338|MedGen:C0238358|OMIM:170400|Office_of_Rare_Diseases:6729
-```
 
 
 
