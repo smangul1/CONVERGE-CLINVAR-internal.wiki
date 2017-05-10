@@ -74,6 +74,9 @@ Am i missing those?
 58 chr9.BENIGN
 ```
 
+
+- Pathogenic variants present as cooom in CONVEGRE and not covered in EXAC
+
 ```
 11,0.815930451128,17298125,C,G,3917,17363,C,G,MEASURESET_TYPE=Variant;MEASURESET_ID=127108;RCV=RCV000114966;ALLELE_ID=132617;SYMBOL=NUCB2;HGVS_C=NM_005013.2:c.-406C>G;MOLECULAR_CONSEQUENCE=NM_005013.2:c.-406C>G:2KB_upstream_variant;CLINICAL_SIGNIFICANCE=Likely_pathogenic;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=Genomic_Research_Center..Shahid_Beheshti_University_of_Medical_Sciences;ALL_TRAITS=not_provided|not_provided;ORIGIN=somatic;XREFS=MedGen:CN221809|OMIM:608020
 17,0.584680451128,32579788,A,G,8838,12442,A,G,MEASURESET_TYPE=Variant;MEASURESET_ID=14207;RCV=RCV000015271|RCV000015272|RCV000015273|RCV000015274;ALLELE_ID=29246;SYMBOL=CCL2;CLINICAL_SIGNIFICANCE=Pathogenic|risk_factor;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=OMIM;ALL_TRAITS=Spina_bifida..susceptibility_to|SPINA_BIFIDA..SUSCEPTIBILITY_TO|Coronary_artery_disease..modifier_of|Coronary_artery_disease..development_of..in_hiv|Mycobacterium_tuberculosis..susceptibility_to;ALL_PMIDS=11500196..15466648..16352737..16596675..18940815;ORIGIN=germline;XREFS=MedGen:C1834750|MedGen:C1834751|Genetic_Alliance:Mycobacterium+tuberculosis%2C+susceptibility+to+infection+by/5011|MedGen:C1834752|OMIM:607948
