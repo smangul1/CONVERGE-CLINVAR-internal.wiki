@@ -87,7 +87,7 @@ Am i missing those?
 
 
 
-# New results (May 8, 2017)
+# results (May 8, 2017)
 
 Obtained by running 
 
