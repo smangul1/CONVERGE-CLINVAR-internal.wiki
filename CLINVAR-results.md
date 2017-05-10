@@ -75,7 +75,7 @@ Am i missing those?
 ```
 
 
-- Pathogenic variants present as cooom in CONVEGRE and not covered in EXAC
+- Pathogenic variants present as common in CONVEGRE and not covered in EXAC
 
 ```
 11,0.815930451128,17298125,C,G,3917,17363,C,G,MEASURESET_TYPE=Variant;MEASURESET_ID=127108;RCV=RCV000114966;ALLELE_ID=132617;SYMBOL=NUCB2;HGVS_C=NM_005013.2:c.-406C>G;MOLECULAR_CONSEQUENCE=NM_005013.2:c.-406C>G:2KB_upstream_variant;CLINICAL_SIGNIFICANCE=Likely_pathogenic;PATHOGENIC=1;BENIGN=0;CONFLICTED=0;REVIEW_STATUS=no_assertion_criteria_provided;GOLD_STARS=0;ALL_SUBMITTERS=Genomic_Research_Center..Shahid_Beheshti_University_of_Medical_Sciences;ALL_TRAITS=not_provided|not_provided;ORIGIN=somatic;XREFS=MedGen:CN221809|OMIM:608020
