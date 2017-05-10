@@ -37,8 +37,10 @@ results are here
 I am missing those
 ```
 15:45409472 (triallelic SNP in ExAC, should use the second most common allele in ExAC and see whether that allele is less than 0.05)
- 1:201035071 20:10639222
- 2:241812428 6:51824680 (also triallelic) 
+1:201035071 
+20:10639222
+2:241812428 
+6:51824680 (also triallelic) 
 8:133900495
 ```
 
