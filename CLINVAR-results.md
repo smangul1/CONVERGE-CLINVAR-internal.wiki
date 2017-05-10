@@ -46,7 +46,33 @@ Am i missing those?
 
 - No. all of them have different alleles in the CLINVAR compared to EXAC/CONVEGRE
 
+### Number  of BENIGN variants common in CONVEGRE ana rare in EXAC
 
+```
+/u/home/s/serghei/project/CONVERGE/clinvarNew
+77 chr10.BENIGN
+36 chr11.BENIGN
+43 chr12.BENIGN
+26 chr13.BENIGN
+39 chr14.BENIGN
+52 chr15.BENIGN
+57 chr16.BENIGN
+61 chr17.BENIGN
+13 chr18.BENIGN
+65 chr19.BENIGN
+101 chr1.BENIGN
+18 chr20.BENIGN
+18 chr21.BENIGN
+24 chr22.BENIGN
+168 chr2.BENIGN
+61 chr3.BENIGN
+46 chr4.BENIGN
+56 chr5.BENIGN
+72 chr6.BENIGN
+56 chr7.BENIGN
+36 chr8.BENIGN
+58 chr9.BENIGN
+```
 
 
 # New results (May 8, 2017)
