@@ -87,6 +87,7 @@ CLINICAL_SIGNIFICANCE=Likely_pathogenic; 6,0.366776315789,151948366,G,A,13475,78
 
 
 
+
 # results (May 8, 2017)
 
 Obtained by running 
