@@ -4,9 +4,9 @@ Cases:
 3) common in CONVERGE and common in NFE and present in CLINVAR as pathogenic 
 4) present in CONVERGE and not present in NFE and present in CLINVAR as pathogenic  
 
-#Update May 19 2017
+# Update May 19 2017
 
-consider CONVERGE>0.03 and EXAC<
+- Let me know if using a filtering of <= 0.005 in ExAC and >= 0.03 in CONVERGE changes the list for Table 1 though
 
 ```
 /u/home/s/serghei/project/CONVERGE/clinvarNew2
