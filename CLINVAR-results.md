@@ -4,6 +4,14 @@ Cases:
 3) common in CONVERGE and common in NFE and present in CLINVAR as pathogenic 
 4) present in CONVERGE and not present in NFE and present in CLINVAR as pathogenic  
 
+#Update May 19 2017
+
+consider CONVERGE>0.03 and EXAC<
+
+```
+/u/home/s/serghei/project/CONVERGE/clinvarNew2
+while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_converge_exac.py ../freq_EXAC_supportedByAnyIndividuals/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count ${line} chr${line};done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
+```
 
 
 # Update May 10
