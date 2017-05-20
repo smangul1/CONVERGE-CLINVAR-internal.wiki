@@ -18,7 +18,7 @@ cat *notEXAC_CONVERGE | grep -v freqCONVERGE | sort -t "," -k 1n | grep -v "BENI
 ```
 
 Found 1 new
-- 60720246
+- rs11886868
 
 
 # Update May 10
