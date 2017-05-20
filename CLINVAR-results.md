@@ -12,6 +12,14 @@ Cases:
 /u/home/s/serghei/project/CONVERGE/clinvarNew2
 while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_converge_exac.py ../freq_EXAC_supportedByAnyIndividuals/${line}_NFE.csv ../freq_CONVERGE/converge.maf.chr${line}.frq.count ${line} chr${line};done<~/code/CONVERGE-CLINVAR-internal/chr.txt 
 ```
+## not present on EXAC
+```
+cat *notEXAC_CONVERGE | grep -v freqCONVERGE | sort -t "," -k 1n | grep -v "BENIGN=1" | grep -v "CONFLICTED=1" | wc -l
+```
+
+Found 2 new
+- 17298125
+- 60720246
 
 
 # Update May 10
