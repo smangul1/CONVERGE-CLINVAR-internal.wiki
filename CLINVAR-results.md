@@ -17,8 +17,7 @@ while read line; do python ~/code/CONVERGE-CLINVAR-internal/compare_clinvar_conv
 cat *notEXAC_CONVERGE | grep -v freqCONVERGE | sort -t "," -k 1n | grep -v "BENIGN=1" | grep -v "CONFLICTED=1" | wc -l
 ```
 
-Found 2 new
-- 17298125
+Found 1 new
 - 60720246
 
 
