@@ -1,15 +1,27 @@
 # CLINVAR Data
 
-01/07/17
+# Update May 21
 
-Data was downloaded from 
-https://github.com/macarthur-lab/clinvar
+number of CLINVAR variants considered
+```
+/u/home/s/serghei/project/CONVERGE/clinvar/new/clinvar/output/b37/single
+grep "PATHOGENIC=1;BENIGN=0;CONFLICTED=0" clinvar_alleles.single.b37.vcf | wc -l
+53744
+```
 
-The tools didn't work I directly download from here
-https://github.com/macarthur-lab/clinvar/blob/master/clinvar.tsv.gz
+- Number of CLINVAR covered in EXAC
+```
+grep "PATHOGENIC=1;BENIGN=0" clinvar_alleles.single.b37.vcf | awk '{print $1"-"$2}' | sort | uniq >clinvar_alleles.single.b37.positions
+```
+prepare EXAC
+```
+awk '{print $1"-"$2}' ExAC.r0.3.1.sites.vep.vcf | grep -v "##" | sort | uniq >ExAC.r0.3.1.sites.vep.pos
+```
 
-The original data is here
-ftp://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh37/
+```
+comm -12 ExAC.r0.3.1.sites.vep.pos /u/home/s/serghei/project/CONVERGE/clinvar/new/clinvar/output/b37/single/clinvar_alleles.single.b37.positions | wc -l
+15157
+```
 
 # Update April 27
 
